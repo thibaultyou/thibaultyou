@@ -18,7 +18,6 @@ Senior Full-Stack Engineer at **L'Oréal**, on an internal platform for beauty d
 
 - [prompt-library](https://github.com/thibaultyou/prompt-library): AI prompt library with CLI, automated metadata and CI runs.
 - [prompt-blueprint](https://github.com/thibaultyou/prompt-blueprint): prompt engineering best practices and production-ready meta-prompts.
-- [cv](https://github.com/thibaultyou/cv): my CV as code, one YAML source rendered to PDF, HTML and Markdown.
 
 ## Stack
 
